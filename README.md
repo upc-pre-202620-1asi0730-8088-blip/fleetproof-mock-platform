@@ -1,5 +1,11 @@
 # FleetProof-mock-platform
 
+## Estado del repositorio — Sprint 4
+
+Este repositorio conserva la Fake RESTful API de TB1/Sprint 2. La aplicación vigente utiliza [fleetproof-platform](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform), desarrollado en C# con PostgreSQL, y su [API en Render](https://fleetproof-platform.onrender.com/api/v1/health).
+
+El [frontend actual](https://zesty-sorbet-f6d433.netlify.app/) debe consumir ese backend real. El mock se conserva para reproducir el incremento histórico y no ofrece información oficial ni pagos reales. La normalización de main y develop conserva sus cinco commits históricos; no reconstruye participaciones del equipo.
+
 Fake RESTful API del curso Aplicaciones Web. Reutiliza el JSON Server del frontend y los datos ficticios de demostracion; no sustituye al backend real.
 
 ## Ejecucion
